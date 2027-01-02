@@ -2,7 +2,7 @@
 
 [中文](README.md) | [English](README_EN.md) | [Русский](README_RU.md)
 
-[![Go Version](https://img.shields.io/badge/Go-1.27%2B-00ADD8?style=flat&logo=go)](https://golang.org) [![Core](https://img.shields.io/badge/Ядро-snishaper--core-00ADD8?style=flat&logo=go)](https://github.com/SnishaperTeam/snishaper-core) [![License](https://img.shields.io/badge/Лицензия-AGPL--3.0-blue?style=flat&logo=open-source-initiative)](LICENSE) [![Wiki](https://img.shields.io/badge/Документация-Wiki-orange?style=flat&logo=readthedocs)](https://github.com/SnishaperTeam/SniShaper/wiki) [![GitHub Release](https://img.shields.io/github/v/release/SnishaperTeam/SniShaper?style=flat&logo=github&label=Релиз)](https://github.com/SnishaperTeam/SniShaper/releases) [![GitHub Downloads](https://img.shields.io/github/downloads/SnishaperTeam/SniShaper/total?style=flat&logo=github&label=Загрузки)](https://github.com/SnishaperTeam/SniShaper/releases) [![GitHub last commit](https://img.shields.io/github/last-commit/SnishaperTeam/SniShaper?style=flat&logo=git&label=Последний%20коммит)](https://github.com/SnishaperTeam/SniShaper/commits/main) [![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/SnishaperTeam/SniShaper/build.yml?style=flat&logo=githubactions&label=CI)](https://github.com/SnishaperTeam/SniShaper/actions) [![Go coverage](https://img.shields.io/badge/Go%20coverage-16.0%25-orange?logo=go)](https://github.com/SnishaperTeam/SniShaper/actions/workflows/update-coverage-badges.yml) [![TS coverage](https://img.shields.io/badge/TS%20coverage-5.74%25-blue?logo=typescript)](https://github.com/SnishaperTeam/SniShaper/actions/workflows/update-coverage-badges.yml) [![golangci-lint](https://img.shields.io/badge/linted%20by-golangci--lint-00ADD8?logo=go)](https://golangci-lint.run/)
+[![Go Version](https://img.shields.io/badge/Go-1.27%2B-00ADD8?style=flat&logo=go)](https://golang.org) [![Core](https://img.shields.io/badge/Ядро-snishaper--core-00ADD8?style=flat&logo=go)](https://github.com/SnishaperTeam/snishaper-core) [![License](https://img.shields.io/badge/Лицензия-AGPL--3.0-blue?style=flat&logo=open-source-initiative)](LICENSE) [![Wiki](https://img.shields.io/badge/Документация-Wiki-orange?style=flat&logo=readthedocs)](https://github.com/SnishaperTeam/SniShaper/wiki) [![GitHub Release](https://img.shields.io/github/v/release/SnishaperTeam/SniShaper?style=flat&logo=github&label=Релиз)](https://github.com/SnishaperTeam/SniShaper/releases) [![GitHub Downloads](https://img.shields.io/github/downloads/SnishaperTeam/SniShaper/total?style=flat&logo=github&label=Загрузки)](https://github.com/SnishaperTeam/SniShaper/releases) [![GitHub last commit](https://img.shields.io/github/last-commit/SnishaperTeam/SniShaper?style=flat&logo=git&label=Последний%20коммит)](https://github.com/SnishaperTeam/SniShaper/commits/main) [![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/SnishaperTeam/SniShaper/build.yml?style=flat&logo=githubactions&label=CI)](https://github.com/SnishaperTeam/SniShaper/actions) [![Go coverage](https://img.shields.io/badge/Go%20coverage-16.8%25-orange?logo=go)](https://github.com/SnishaperTeam/SniShaper/actions/workflows/update-coverage-badges.yml) [![TS coverage](https://img.shields.io/badge/TS%20coverage-5.73%25-blue?logo=typescript)](https://github.com/SnishaperTeam/SniShaper/actions/workflows/update-coverage-badges.yml) [![golangci-lint](https://img.shields.io/badge/linted%20by-golangci--lint-00ADD8?logo=go)](https://golangci-lint.run/)
 
 **SniShaper** — это локальный прокси-инструмент для сложных сетевых условий, использующий **инъекцию ECH**, **фрагментацию TLS**, **преобразование QUIC**, **миграцию сессий** и другие решения, обеспечивая стабильный и гибкий доступ в интернет.
 
@@ -56,6 +56,12 @@
 
 ---
 
+## Поддержать
+
+Если SniShaper вам помог, поддержите разработку и поддержку проекта через **[Afdian](https://afdian.com/a/Snishaper)**.
+
+---
+
 ## План работ (TODO)
 
 Информацию о предстоящих планах по разработке и выполненных задачах можно найти в файле [todo.md](todo.md).
@@ -84,7 +90,7 @@
 По остальным платформам и инструкциям по сборке обратитесь к следующим документам:
 
 - **[Platform_RU.md](docs/Platform_RU.md)** — быстрый старт для платформ, использование CLI и мобильные версии.
-- **[build_RU.md](docs/build_RU.md)** — руководство по сборке и матрица из 12 целей.
+- **[build_RU.md](docs/build_RU.md)** — руководство по сборке и матрица из 14 целей.
 
 ---
 
@@ -102,7 +108,7 @@
 
 ## Сборка и разработка
 
-В настоящее время фронтенд построен на **Wails v3 + React 19 + MUI**, а ядро разрабатывается на **Go**, поддерживая GUI для Windows / Linux и кроссплатформенный CLI — всего 12 целей сборки. Полное руководство по сборке — в **[build_RU.md](docs/build_RU.md)**.
+В настоящее время фронтенд построен на **Wails v3 + React 19 + MUI**, а ядро разрабатывается на **Go**, поддерживая GUI для Windows / Linux / macOS и кроссплатформенный CLI — всего 14 целей сборки. Полное руководство по сборке — в **[build_RU.md](docs/build_RU.md)**.
 
 Мы завершим реализацию нативного GUI в одном из следующих стабильных релизов, чтобы сократить потребление памяти фронтендом.
 

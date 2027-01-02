@@ -15,7 +15,10 @@ param(
     # Empty = WINGET_PRIVACY_URL env, then the canonical docs/PRIVACY.md URL.
     [string]$PrivacyUrl = '',
 
-    [switch]$DryRun
+    [switch]$DryRun,
+
+    # Refresh title/body of the existing open PR only (used after Dumplings creates it).
+    [switch]$UpdatePrBodyOnly
 )
 
 # Submits (or refreshes) the winget-pkgs manifest PR for a stable SniShaper
@@ -249,13 +252,13 @@ function Build-PrBody {
     # Standard microsoft/winget-pkgs PR template. Keep it short and factual:
     # long marketing copy and installer tables are not part of the standard
     # template and slow review. Report installer digests in the Description.
-    $kind = if ($IsNewPackage) { 'New package' } else { 'Version update' }
+    $kind = if ($IsNewPackage) { 'New package' } else { 'New version' }
     $digestList = foreach ($arch in $Archs) {
         $entry = $Installers[$arch]
         "- $arch ``$($entry.Sha256)``"
     }
     $bodyLines = [System.Collections.Generic.List[string]]::new()
-    $bodyLines.Add('<!-- PR Title Format: "New package: Publisher.Name version X.Y.Z" or "Update: Publisher.Name to X.Y.Z" -->')
+    $bodyLines.Add('<!-- PR Title Format: "New package: Publisher.Name version X.Y.Z" or "New version: Publisher.Name version X.Y.Z" -->')
     $bodyLines.Add('')
     $bodyLines.Add('## Description')
     $bodyLines.Add('<!-- Describe what this PR changes. For manifest submissions, include the package name and version. -->')
@@ -470,7 +473,7 @@ foreach ($other in $others) {
 }
 
 $manifests = Build-Manifests -Version $version -ReleaseDate $releaseDate -Installers $installers
-$prTitle = if ($isNewPackage) { "New package: $PackageId version $version" } else { "Update: $PackageId to $version" }
+$prTitle = if ($isNewPackage) { "New package: $PackageId version $version" } else { "New version: $PackageId version $version" }
 $prBody = Build-PrBody -Version $version -Installers $installers -IsNewPackage:$isNewPackage
 
 # Preflight: a dead privacy policy URL would fail review under policy 1.5.1.
@@ -479,6 +482,25 @@ if (-not (Test-PolicyUrl -Url $PrivacyUrl)) {
     exit 1
 }
 Write-Host "::notice::privacy policy URL reachable: $PrivacyUrl"
+
+if ($UpdatePrBodyOnly) {
+    if (-not $reusable -or $reusable.head.repo.full_name -ne $ForkRepo) {
+        Write-Host "::error::no open PR from $ForkRepo found to refresh"
+        exit 1
+    }
+    $prNumber = $reusable.number
+    if ($reusable.title -ne $prTitle -or $reusable.body -ne $prBody) {
+        $patch = Invoke-GhApi -Method PATCH -Token $token -Path "/repos/$Upstream/pulls/$prNumber" `
+            -Body @{ title = $prTitle; body = $prBody }
+        if ($patch.Status -ne 200) {
+            Write-Host "::error::cannot update PR #$prNumber title/body (HTTP $($patch.Status))"
+            exit 1
+        }
+        Write-Host "::notice::PR #$prNumber title/body refreshed"
+    }
+    Write-Host "::notice::winget PR ready: https://github.com/$Upstream/pull/$prNumber"
+    exit 0
+}
 
 if ($DryRun) {
     Write-Host "::group::plan"

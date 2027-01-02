@@ -2,7 +2,7 @@
 
 [中文](README.md) | [English](README_EN.md) | [Русский](README_RU.md)
 
-[![Go Version](https://img.shields.io/badge/Go最低版本-1.27%2B-00ADD8?style=flat&logo=go)](https://golang.org) [![Core](https://img.shields.io/badge/核心库-snishaper--core-00ADD8?style=flat&logo=go)](https://github.com/SnishaperTeam/snishaper-core) [![License](https://img.shields.io/badge/许可证-AGPL--3.0-blue?style=flat&logo=open-source-initiative)](LICENSE) [![Wiki](https://img.shields.io/badge/文档-Wiki-orange?style=flat&logo=readthedocs)](https://github.com/SnishaperTeam/SniShaper/wiki) [![GitHub Release](https://img.shields.io/github/v/release/SnishaperTeam/SniShaper?style=flat&logo=github&label=版本)](https://github.com/SnishaperTeam/SniShaper/releases) [![GitHub Downloads](https://img.shields.io/github/downloads/SnishaperTeam/SniShaper/total?style=flat&logo=github&label=下载量)](https://github.com/SnishaperTeam/SniShaper/releases) [![GitHub last commit](https://img.shields.io/github/last-commit/SnishaperTeam/SniShaper?style=flat&logo=git&label=最后提交)](https://github.com/SnishaperTeam/SniShaper/commits/main) [![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/SnishaperTeam/SniShaper/build.yml?style=flat&logo=githubactions&label=持续集成)](https://github.com/SnishaperTeam/SniShaper/actions) [![Go coverage](https://img.shields.io/badge/Go%20coverage-16.0%25-orange?logo=go)](https://github.com/SnishaperTeam/SniShaper/actions/workflows/update-coverage-badges.yml) [![TS coverage](https://img.shields.io/badge/TS%20coverage-5.74%25-blue?logo=typescript)](https://github.com/SnishaperTeam/SniShaper/actions/workflows/update-coverage-badges.yml) [![golangci-lint](https://img.shields.io/badge/linted%20by-golangci--lint-00ADD8?logo=go)](https://golangci-lint.run/)
+[![Go Version](https://img.shields.io/badge/Go最低版本-1.27%2B-00ADD8?style=flat&logo=go)](https://golang.org) [![Core](https://img.shields.io/badge/核心库-snishaper--core-00ADD8?style=flat&logo=go)](https://github.com/SnishaperTeam/snishaper-core) [![License](https://img.shields.io/badge/许可证-AGPL--3.0-blue?style=flat&logo=open-source-initiative)](LICENSE) [![Wiki](https://img.shields.io/badge/文档-Wiki-orange?style=flat&logo=readthedocs)](https://github.com/SnishaperTeam/SniShaper/wiki) [![GitHub Release](https://img.shields.io/github/v/release/SnishaperTeam/SniShaper?style=flat&logo=github&label=版本)](https://github.com/SnishaperTeam/SniShaper/releases) [![GitHub Downloads](https://img.shields.io/github/downloads/SnishaperTeam/SniShaper/total?style=flat&logo=github&label=下载量)](https://github.com/SnishaperTeam/SniShaper/releases) [![GitHub last commit](https://img.shields.io/github/last-commit/SnishaperTeam/SniShaper?style=flat&logo=git&label=最后提交)](https://github.com/SnishaperTeam/SniShaper/commits/main) [![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/SnishaperTeam/SniShaper/build.yml?style=flat&logo=githubactions&label=持续集成)](https://github.com/SnishaperTeam/SniShaper/actions) [![Go coverage](https://img.shields.io/badge/Go%20coverage-16.8%25-orange?logo=go)](https://github.com/SnishaperTeam/SniShaper/actions/workflows/update-coverage-badges.yml) [![TS coverage](https://img.shields.io/badge/TS%20coverage-5.73%25-blue?logo=typescript)](https://github.com/SnishaperTeam/SniShaper/actions/workflows/update-coverage-badges.yml) [![golangci-lint](https://img.shields.io/badge/linted%20by-golangci--lint-00ADD8?logo=go)](https://golangci-lint.run/)
 
 **SniShaper** 是一款为复杂网络环境设计的本地代理软件，通过 **ECH 注入**、**TLS 分片**、**QUIC 转换**、**会话迁移** 等多种解决方案，帮助实现复杂环境下稳定而灵活的网络访问体验。
 
@@ -56,6 +56,12 @@
 
 ---
 
+## 赞助
+
+如果 SniShaper 对你有帮助，欢迎通过 **[爱发电](https://afdian.com/a/Snishaper)** 赞助支持项目的开发与维护。
+
+---
+
 ## TODO
 
 了解下一步的开发计划及已完成的任务，请参阅[todo.md](todo.md)。
@@ -84,7 +90,7 @@
 对于其它平台的情况和构建方式，详见以下文档：
 
 - **[Platform.md](docs/Platform.md)** — 各平台快速上手、CLI 用法与移动端伴侣。
-- **[build.md](docs/build.md)** — 构建指南与 12 目标产物矩阵。
+- **[build.md](docs/build.md)** — 构建指南与 14 目标产物矩阵。
 
 ---
 
@@ -102,7 +108,7 @@
 
 ## 构建与开发
 
-本项目在目前，前端基于 **Wails v3 + React 19 + MUI** 构建，核心使用 **Go** 开发，支持 Windows / Linux 双平台 GUI 与跨平台 CLI 共 12 个构建目标。完整的构建指南详见 **[build.md](docs/build.md)**。
+本项目在目前，前端基于 **Wails v3 + React 19 + MUI** 构建，核心使用 **Go** 开发，支持 Windows / Linux / macOS GUI 与跨平台 CLI 共 14 个构建目标。完整的构建指南详见 **[build.md](docs/build.md)**。
 
 我们会在不久后的另一个稳定版本完成原生 GUI 实现，减少前端的内存占用。
 

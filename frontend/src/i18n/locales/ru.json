@@ -922,6 +922,8 @@
     "contributors": "Участники",
     "maintainers": "Мейнтейнеры",
     "website": "Официальный сайт",
+    "github": "GitHub",
+    "copyleft": "Copyleft 2025-2026, SniShaper Team и JetCPP Team.",
     "description": "SniShaper — мощный сетевой инструмент для обработки SNI и ECH, обеспечивающий безопасные сетевые подключения.",
     "features": "Основные возможности",
     "feature_ech": "Шифрование ECH",
@@ -995,7 +997,10 @@
     "restart_now": "Перезапустить сейчас",
     "restart_later": "Позже",
     "restart_to_update": "Перезапустить для обновления",
-    "restart_prompt_desc": "Новый пакет загружен. Перезапустить приложение сейчас, чтобы применить обновление?"
+    "restart_prompt_desc": "Новый пакет загружен. Перезапустить приложение сейчас, чтобы применить обновление?",
+    "sponsor": "Поддержать",
+    "sponsor_desc": "Поддержите разработку и поддержку SniShaper через Afdian.",
+    "sponsor_action": "Поддержать на Afdian"
   },
   "window": {
     "minimize": "Свернуть",

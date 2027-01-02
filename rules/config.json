@@ -1858,6 +1858,21 @@
       "nat64_enabled": false
     },
     {
+      "id": "sg-manual-web-static-archive-org",
+      "name": "web-static.archive.org",
+      "mode": "tls-rf",
+      "domains": [
+        "web-static.archive.org"
+      ],
+      "ech_enabled": false,
+      "use_cf_pool": false,
+      "cert_verify": {},
+      "website": "archive",
+      "enabled": true,
+      "upstream": "207.241.237.2",
+      "nat64_enabled": false
+    },
+    {
       "id": "sg-manual-uploads-github",
       "name": "uploads.github.com",
       "mode": "mitm",
@@ -3196,7 +3211,6 @@
       "cert_verify": {},
       "website": "speedtest",
       "enabled": true,
-      "upstream": "151.101.130.219",
       "nat64_enabled": false
     },
     {
@@ -4074,7 +4088,9 @@
       "name": "Roblox",
       "mode": "tls-rf",
       "domains": [
-        "roblox.com"
+        "roblox.com",
+        "rbxcdn.com",
+        "rbx.com"
       ],
       "ech_enabled": false,
       "use_cf_pool": false,

@@ -2,7 +2,7 @@
 
 [中文](README.md) | [English](README_EN.md) | [Русский](README_RU.md)
 
-[![Go Version](https://img.shields.io/badge/Go-1.27%2B-00ADD8?style=flat&logo=go)](https://golang.org) [![Core](https://img.shields.io/badge/Core-snishaper--core-00ADD8?style=flat&logo=go)](https://github.com/SnishaperTeam/snishaper-core) [![License](https://img.shields.io/badge/License-AGPL--3.0-blue?style=flat&logo=open-source-initiative)](LICENSE) [![Wiki](https://img.shields.io/badge/Docs-Wiki-orange?style=flat&logo=readthedocs)](https://github.com/SnishaperTeam/SniShaper/wiki) [![GitHub Release](https://img.shields.io/github/v/release/SnishaperTeam/SniShaper?style=flat&logo=github&label=Release)](https://github.com/SnishaperTeam/SniShaper/releases) [![GitHub Downloads](https://img.shields.io/github/downloads/SnishaperTeam/SniShaper/total?style=flat&logo=github&label=Downloads)](https://github.com/SnishaperTeam/SniShaper/releases) [![GitHub last commit](https://img.shields.io/github/last-commit/SnishaperTeam/SniShaper?style=flat&logo=git&label=Last%20Commit)](https://github.com/SnishaperTeam/SniShaper/commits/main) [![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/SnishaperTeam/SniShaper/build.yml?style=flat&logo=githubactions&label=CI)](https://github.com/SnishaperTeam/SniShaper/actions) [![Go coverage](https://img.shields.io/badge/Go%20coverage-16.0%25-orange?logo=go)](https://github.com/SnishaperTeam/SniShaper/actions/workflows/update-coverage-badges.yml) [![TS coverage](https://img.shields.io/badge/TS%20coverage-5.74%25-blue?logo=typescript)](https://github.com/SnishaperTeam/SniShaper/actions/workflows/update-coverage-badges.yml) [![golangci-lint](https://img.shields.io/badge/linted%20by-golangci--lint-00ADD8?logo=go)](https://golangci-lint.run/)
+[![Go Version](https://img.shields.io/badge/Go-1.27%2B-00ADD8?style=flat&logo=go)](https://golang.org) [![Core](https://img.shields.io/badge/Core-snishaper--core-00ADD8?style=flat&logo=go)](https://github.com/SnishaperTeam/snishaper-core) [![License](https://img.shields.io/badge/License-AGPL--3.0-blue?style=flat&logo=open-source-initiative)](LICENSE) [![Wiki](https://img.shields.io/badge/Docs-Wiki-orange?style=flat&logo=readthedocs)](https://github.com/SnishaperTeam/SniShaper/wiki) [![GitHub Release](https://img.shields.io/github/v/release/SnishaperTeam/SniShaper?style=flat&logo=github&label=Release)](https://github.com/SnishaperTeam/SniShaper/releases) [![GitHub Downloads](https://img.shields.io/github/downloads/SnishaperTeam/SniShaper/total?style=flat&logo=github&label=Downloads)](https://github.com/SnishaperTeam/SniShaper/releases) [![GitHub last commit](https://img.shields.io/github/last-commit/SnishaperTeam/SniShaper?style=flat&logo=git&label=Last%20Commit)](https://github.com/SnishaperTeam/SniShaper/commits/main) [![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/SnishaperTeam/SniShaper/build.yml?style=flat&logo=githubactions&label=CI)](https://github.com/SnishaperTeam/SniShaper/actions) [![Go coverage](https://img.shields.io/badge/Go%20coverage-16.8%25-orange?logo=go)](https://github.com/SnishaperTeam/SniShaper/actions/workflows/update-coverage-badges.yml) [![TS coverage](https://img.shields.io/badge/TS%20coverage-5.73%25-blue?logo=typescript)](https://github.com/SnishaperTeam/SniShaper/actions/workflows/update-coverage-badges.yml) [![golangci-lint](https://img.shields.io/badge/linted%20by-golangci--lint-00ADD8?logo=go)](https://golangci-lint.run/)
 
 **SniShaper** is a local proxy tool for complex network environments, using **ECH Injection**, **TLS Fragmentation**, **QUIC Conversion**, **Session Migration** and other solutions to deliver a stable and flexible browsing experience.
 
@@ -56,6 +56,12 @@ Join the Matrix group **[Snishaper and FlowWeaver building](https://matrix.to/#/
 
 ---
 
+## Sponsor
+
+If SniShaper helps you, consider supporting its development and maintenance via **[Afdian](https://afdian.com/a/Snishaper)**.
+
+---
+
 ## TODO
 
 To learn about the next development plan and completed tasks, please refer to [todo.md](todo.md).
@@ -84,7 +90,7 @@ For most users, we recommend downloading the latest stable Windows build straigh
 For the other platforms and for build instructions, see the following documents:
 
 - **[Platform_EN.md](docs/Platform_EN.md)** — per-platform quick start, CLI usage and mobile companions.
-- **[build_EN.md](docs/build_EN.md)** — build guide and the 12-target artifact matrix.
+- **[build_EN.md](docs/build_EN.md)** — build guide and the 14-target artifact matrix.
 
 ---
 
@@ -102,7 +108,7 @@ For detailed technical principles and custom rule guides, refer to the [**GitHub
 
 ## Build and Development
 
-The frontend is currently built with **Wails v3 + React 19 + MUI**, with the core developed in **Go**, supporting Windows / Linux dual-platform GUI and cross-platform CLI for a total of 12 build targets. The full build guide is in **[build_EN.md](docs/build_EN.md)**.
+The frontend is currently built with **Wails v3 + React 19 + MUI**, with the core developed in **Go**, supporting Windows / Linux / macOS GUI and cross-platform CLI for a total of 14 build targets. The full build guide is in **[build_EN.md](docs/build_EN.md)**.
 
 We will complete a native GUI implementation in an upcoming stable release, to reduce the frontend's memory footprint.
 
